@@ -200,11 +200,19 @@ app.post('/api/start', async (req, res) => {
     }
 
     if (isAudio) {
-        args.push('-f', 'ba/b', '-x', '--audio-format', format,
-                '--audio-quality', quality === 'best' ? '0' : `${quality}K`);
+        args.push(
+            '-f', 'ba/b', 
+            '-x', 
+            '--audio-format', format,
+            '--audio-quality', quality === 'best' ? '0' : `${quality}K`
+        );
     } else {
-        const h = quality === 'best' ? '' : `[height<=${quality}]`;
-        args.push('-f', `bv*${h}+ba/b${h}/bv*+ba/b`, '--merge-output-format', format);
+        if (quality === 'best') {
+            args.push('-f', 'bv*+ba/b');
+        } else {
+            args.push('-f', `bv*[height<=${quality}]+ba/b[height<=${quality}]/bv*+ba/b`);
+        }
+        args.push('--merge-output-format', format);
     }
     args.push('--', `https://www.youtube.com/watch?v=${id}`);
 
