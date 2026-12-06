@@ -146,6 +146,7 @@ downloadBtn.addEventListener('click', async () => {
         a.href = `/api/file/${id}`;
         a.download = filename;
         a.click();
+        document.getElementById('askToDownload').hidden = false;
     } catch (err) {
         bar.classList.remove('indeterminate');
         bar.classList.add('error');

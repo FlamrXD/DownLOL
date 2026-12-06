@@ -78,11 +78,21 @@
         </div>
         <p id="status"></p>
     </main>
+    <div class="asktodownload" id="askToDownload" hidden>
+        <p id="askToDownloadpar">Seems like you're enjoying DownLOL! Download the standalone to skip queues and to have faster downloads. It's free and frees server loads!</p>
+        <div class="actions">
+            <a href="https://github.com/FlamrXD/DownLOL/releases/latest" target="_blank" rel="noopener noreferrer"
+                class="dl-link">Download</a>
+            <button type="button" class="close-btn"
+                onclick="document.getElementById('askToDownload').hidden = true">Close</button>
+        </div>
+    </div>
     <footer>
     </footer>
     <script src="js/settings.js"></script>
     </script>
     <script src="js/client.js"></script>
+    <script src="js/begging.js"></script>
 </body>
 
 </html>
