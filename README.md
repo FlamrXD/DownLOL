@@ -1,12 +1,9 @@
-# DownLOL
+# DownLOL - Desktop Branch
 [🔗](https://downlol.onrender.com/)
-
 A OSS Web YT Downloader.
-## Deploy:
-Make sure to put your cookies.txt in ```/etc/secrets``` (Default ENV for Render)
-
-Make it to point it to this repo and if the hosting supports it, it will automatically install using [Dockerfile](https://github.com/FlamrXD/DownLOL/blob/main/Dockerfile)
-
+**The web version [is here](https://github.com/FlamrXD/DownLOL/tree/render)**
+## Download
+Download the latest [release here](https://github.com/FlamrXD/DownLOL/releases/latest)
 ## Acknowledgements
 
  - [YT-DLP](https://github.com/yt-dlp/yt-dlp)
